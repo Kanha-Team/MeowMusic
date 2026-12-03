@@ -35,7 +35,7 @@ dependencies = [
     "qrcode==8.2",
     "requests==2.34.2",
     "search-engine-parser==0.6.8",
-    "speechrecognition==3.17.0",
+    "speechrecognition==3.18.0",
     "speedtest-cli==2.1.3",
     "spotipy==2.26.0",
     "telegraph==2.2.0",
