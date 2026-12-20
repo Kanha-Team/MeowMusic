@@ -32,7 +32,7 @@ dependencies = [
     "python-whois==0.9.6",
     "py-yt-search>=0.8.2",
     "pyyaml>=6.0.4",
-    "qrcode==8.2",
+    "qrcode==8.3.1",
     "requests==2.34.2",
     "search-engine-parser==0.6.8",
     "speechrecognition==3.17.0",
